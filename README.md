@@ -69,7 +69,7 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nekrappadyrahul-ux&bg_color=00000000&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nekrappadyrahul-ux&bg_color=00000000&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 ---
