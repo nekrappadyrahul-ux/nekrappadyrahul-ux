@@ -1,14 +1,8 @@
-&#x20;\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=55&pause=999999&color=FFD700&center=true&vCenter=true&width=800&lines=RAHUL+N](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=55\&pause=999999\&color=FFD700\&center=true\&vCenter=true\&width=800\&lines=RAHUL+N)." alt="Rahul N." />
-\</p>
+&#x20;\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=55&pause=999999&color=FFD700&center=true&vCenter=true&width=800&lines=RAHUL+N](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=55\&pause=999999\&color=FFD700\&center=true\&vCenter=true\&width=800\&lines=RAHUL+N)." alt="Rahul N." /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=AAAAAA&center=true&vCenter=true&width=750&lines=AI+%26+ML+Engineering+Student;Building+Awesome+Projects;Python+%7C+C+%7C+C%2B%2B;Software+Development+Enthusiast;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=AAAAAA\&center=true\&vCenter=true\&width=750\&lines=AI+%26+ML+Engineering+Student;Building+Awesome+Projects;Python+%7C+C+%7C+C%2B%2B;Software+Development+Enthusiast;Always+Learning+Something+New)" alt="Typing SVG" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=AAAAAA&center=true&vCenter=true&width=750&lines=AI+%26+ML+Engineering+Student;Building+Awesome+Projects;Python+%7C+C+%7C+C%2B%2B;Software+Development+Enthusiast;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=AAAAAA\&center=true\&vCenter=true\&width=750\&lines=AI+%26+ML+Engineering+Student;Building+Awesome+Projects;Python+%7C+C+%7C+C%2B%2B;Software+Development+Enthusiast;Always+Learning+Something+New)" alt="Typing SVG" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=nekrappadyrahul-ux&label=PROFILE+VIEWS&color=FFD700&style=flat-square](https://komarev.com/ghpvc/?username=nekrappadyrahul-ux\&label=PROFILE+VIEWS\&color=FFD700\&style=flat-square)" alt="Profile Views" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=nekrappadyrahul-ux&label=PROFILE+VIEWS&color=FFD700&style=flat-square](https://komarev.com/ghpvc/?username=nekrappadyrahul-ux\&label=PROFILE+VIEWS\&color=FFD700\&style=flat-square)" alt="Profile Views" /> \</p>
 
 ---
 
