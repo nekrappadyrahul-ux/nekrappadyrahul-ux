@@ -81,7 +81,7 @@
     <img src="https://skillicons.dev/icons?i=instagram" height="35" alt="Instagram" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://https://www.linkedin.com/in/rahul-nekrappady/">
+  <a href="https://https://www.linkedin.com/in/rahulnekrappady/">
     <img src="https://skillicons.dev/icons?i=linkedin" height="35" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
